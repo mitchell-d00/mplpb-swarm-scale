@@ -247,4 +247,5 @@ tools/           site builder, paper renderer, ablation harness
 
 ## Licence
 
-MIT for code, CC BY 4.0 for documentation. See `LICENSE`.
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
+
