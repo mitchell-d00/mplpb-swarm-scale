@@ -1,5 +1,21 @@
 # Swarm MPLPB
 
+## Start here and how this tool fits
+
+**Use this for:** Coordinate several writers and collections. Leases, fencing, provenance depth and deployment profiles.
+
+**Start here:** [Read setup and examples below](#readme). Example: Inspect the example corpus health, then its forks and provenance depth.
+
+**Requires:** Python standard library and the example corpora; use this repository or the documented complete preserved archive.
+
+**Relationship to Combined MPLPB:** An earlier independently runnable implementation is preserved in Combined under parts/swarm/. Its concurrency and federation features are not automatically enabled in the current Combined reader.
+
+[Combined MPLPB](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages) · [This tool in Nabu](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb-swarm-scale/) · [Choose a tool by task](https://nabu-observation-index.games-inc-5395.chatgpt.site/tools/)
+
+Choose this entry with its own prerequisites, version and evidence. Catalog links
+do not make every feature a dependency of Combined or transfer test results
+between products.
+
 Concurrency, federation, provenance depth, and deployment profiles for an
 MPLPB local web read and written by more than one actor.
 
